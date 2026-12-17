@@ -1,0 +1,51 @@
+{
+  "synthetic_pilot_capable": true,
+  "real_data_production_approved": false,
+  "critical_blockers": [
+    {
+      "id": "B01",
+      "description": "Regulatory locators have not been independently verified against current official provisions.",
+      "status": "OPEN"
+    },
+    {
+      "id": "B02",
+      "description": "Legal entity, contract scope, materiality and jurisdiction applicability still unassessed.",
+      "status": "OPEN"
+    },
+    {
+      "id": "B03",
+      "description": "Inherent, control and residual risk models use uncalibrated demonstration weights.",
+      "status": "OPEN"
+    },
+    {
+      "id": "B04",
+      "description": "LLM extraction is not validated against blind, paraphrased real-world test cases.",
+      "status": "OPEN"
+    },
+    {
+      "id": "B05",
+      "description": "SSO role approvals, segregation of duties and append-only sign-off workflow require institutional integration.",
+      "status": "OPEN"
+    },
+    {
+      "id": "B06",
+      "description": "Infrastructure controls (private network, encryption keys, secrets vault, log retention and monitoring) require deployment validation.",
+      "status": "OPEN"
+    },
+    {
+      "id": "B07",
+      "description": "Human sign-off, CAP closure, risk acceptance and regulatory reporting approval processes are not operational.",
+      "status": "OPEN"
+    },
+    {
+      "id": "B08",
+      "description": "Security penetration test, disaster recovery test and data protection impact assessment must be completed.",
+      "status": "OPEN"
+    },
+    {
+      "id": "B09",
+      "description": "Real vendor documents require privacy, OCR, DLP, retention, evidence integrity and applicable data-transfer controls.",
+      "status": "OPEN"
+    }
+  ]
+}
