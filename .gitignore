@@ -10,3 +10,5 @@ __pycache__/
 releases/
 *.pem
 *.key
+pilot_releases/
+synthetic_tprm/
